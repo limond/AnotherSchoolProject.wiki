@@ -20,4 +20,4 @@ BluetoothPackages sind serialisierbar und wandern durch die ObjectStreams, die a
 
 Die Klasse InterThreadCom schickt Nachrichten an die einzelnen Threads. Soweit wie möglich werden Nachrichten verschickt, deren Inhalt nicht an die Instanzen in den jeweiligen Threads gebunden ist. Dazu wird entweder auf Javas Serializable oder Androids Parcelable gesetzt.
 Im Folgenden ist die bisher implementierte Kommunikation zwischen den Threads gezeigt:
-![](http://gdurl.com/7ZKu)
+![](http://gdurl.com/j6x4)
